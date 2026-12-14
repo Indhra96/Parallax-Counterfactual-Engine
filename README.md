@@ -2,7 +2,7 @@
 
 **One change. Infinite possibilities.** PARALLAX is a browser-based lab for constructing hypothetical worlds, tracing dependencies, testing interventions, and comparing simulated futures.
 
-> **Live demo:** enabled by the GitHub Pages workflow after the first successful deployment. No live URL is claimed before deployment completes.
+> **Live demo:** [Open PARALLAX on GitHub Pages](https://indhra96.github.io/parallax-counterfactual-engine/).
 
 ## What you can do
 
