@@ -20,6 +20,20 @@ PARALLAX requires no account, backend, API key, paid inference service, or cloud
 
 The demos and engine are exploratory. A citation identifies source text attached to an assumption; it does not prove causality. Monte Carlo outputs express uncertainty under the supplied illustrative model and are not real-world probabilities or forecasts.
 
+## Screenshots
+
+### Reality Observatory
+
+The Observatory compares the baseline with alternate reality branches and shows the current outcome trajectory.
+
+![PARALLAX Reality Observatory with outcome metrics, trajectory, and reality branches](docs/images/parallax-observatory.jpg)
+
+### Monte Carlo uncertainty lab
+
+The uncertainty lab summarizes a reproducible seeded ensemble with outcome means and percentile bands.
+
+![PARALLAX Monte Carlo view with the 1,000-run ensemble summary](docs/images/parallax-monte-carlo.jpg)
+
 ## Architecture
 
 ```mermaid
